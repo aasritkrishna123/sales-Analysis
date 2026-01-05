@@ -129,3 +129,9 @@ The data was cleaned, modeled, and visualized using **Power BI**.
 - MIS & Executive Reporting  
 
 ---
+
+📸 Dashboard Preview
+
+![Madhav Sales Dashboard](https://github.com/aasritkrishna123/sales-Analysis/blob/main/Screenshot%202026-01-05%20183151.png)
+
+---
